@@ -102,3 +102,13 @@ npx skills add ad-o-matic/ad-o-matic-sdk
 - **LLM Context (`llms.txt`):** https://ad-o-matic.com/llms.txt
 - **OpenAPI 3.1 Spec:** https://ad-o-matic.com/openapi.json
 - **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0.1/servers?search=ad-o-matic
+
+---
+
+## Indie Developer Showcase Communities
+
+Share your thoughtfully built Android, iOS, Flutter, or React Native project, swap closed-testing feedback, and unlock free peer-to-peer ad space across curated indie apps with automatic AdMob fallback. Using AI coding tools is welcome, while lazy AI slop and link dumps are filtered out automatically.
+
+GitHub Project Directory: https://github.com/ad-o-matic/indie-app-directory
+
+Reddit Community: https://www.reddit.com/r/IndieAppSwap/
