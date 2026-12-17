@@ -1,8 +1,8 @@
-# Ad-o-matic
+# <img src="https://ad-o-matic.com/icon-192.png?v=2" alt="Ad-o-matic" width="32" height="32" valign="middle" /> Ad-o-matic
 
 [![Ad-o-matic MCP connector](https://glama.ai/mcp/connectors/com.ad-o-matic/ad-o-matic/badges/score.svg)](https://glama.ai/mcp/connectors/com.ad-o-matic/ad-o-matic)
 
-Free 1-line peer-to-peer (P2P) mobile app cross-promotion protocol built for AI coding agents and indie developers (`https://ad-o-matic.com`). Supports Android (Jetpack Compose), iOS (SwiftUI), Flutter, React Native / Expo, and Hybrid Mobile WebView apps — zero ad spend, zero user tracking, zero GDPR consent popups, and deterministic official Google Play / Apple App Store download link locks.
+Free 1-line peer-to-peer (P2P) cross-promotion protocol for **mobile apps and verified websites** built for AI coding agents and indie developers (`https://ad-o-matic.com`). Supports Android (Jetpack Compose), iOS (SwiftUI), Flutter, React Native / Expo, and Hybrid Mobile WebView apps — zero ad spend, zero user tracking, zero GDPR consent popups, and deterministic official Google Play / Apple App Store download link locks.
 
 ![Ad-o-matic P2P Cross-Promotion Flow](https://ad-o-matic.com/ad-o-matic-demo.gif)
 
@@ -112,3 +112,7 @@ Share your thoughtfully built Android, iOS, Flutter, or React Native project, sw
 GitHub Project Directory: https://github.com/ad-o-matic/indie-app-directory
 
 Reddit Community: https://www.reddit.com/r/IndieAppSwap/
+
+
+## Websites & Web Apps (100% AI-Agent / MCP)
+Embed the free zero-tracking banner on your website without web forms or browser automation: connect MCP `https://ad-o-matic.com/mcp` (`adomatic_register_website` + `adomatic_verify_website`) or follow the 1-click AI prompt at [ad-o-matic.com/#websites](https://ad-o-matic.com/#websites).
