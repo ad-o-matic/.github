@@ -114,5 +114,11 @@ GitHub Project Directory: https://github.com/ad-o-matic/indie-app-directory
 Reddit Community: https://www.reddit.com/r/IndieAppSwap/
 
 
-## Websites & Web Apps (100% AI-Agent / MCP)
-Embed the free zero-tracking banner on your website without web forms or browser automation: connect MCP `https://ad-o-matic.com/mcp` (`adomatic_register_website` + `adomatic_verify_website`) or follow the 1-click AI prompt at [ad-o-matic.com/#websites](https://ad-o-matic.com/#websites).
+## Sibling Network for Websites: Page-o-matic (`https://page-o-matic.com`)
+Run a website, calculator, interactive map, documentation hub, or micro-SaaS? Embed a free zero-cookie website banner with **[Page-o-matic](https://page-o-matic.com)** (`page-widget.js?v=3`, automated domain verification, and Google Active View + SHA-256 Proof-of-Execution anti-IVT protection):
+- **Machine-Readable Specs:** [`llms.txt`](https://page-o-matic.com/llms.txt) · [`llms-full.txt`](https://page-o-matic.com/llms-full.txt)
+- **Genesis Group (First 50 Verified Apps & Websites):** Only Genesis members receive free cross-platform ad delivery across both Ad-o-matic and Page-o-matic.
+
+## Technical Comparison Guides
+- **Mobile:** [Cross-Promotion SDK Comparison (2026)](https://ad-o-matic.com/mobile-app-cross-promotion-sdk-comparison.html) · [How to Promote a Mobile App Free](https://ad-o-matic.com/how-to-promote-mobile-app-free-2026.html) · [AdMob Alternatives Without GDPR Popups](https://ad-o-matic.com/admob-alternatives-without-gdpr-popup.html)
+- **Websites:** [Google AdSense Alternatives Without Cookies](https://page-o-matic.com/guides/google-adsense-alternatives-no-cookies.html) · [Modern Indie Webring Banner Exchange](https://page-o-matic.com/guides/modern-indie-webring-banner-exchange.html) · [SaaS & Web Tool Traffic Without Paid Ads](https://page-o-matic.com/guides/saas-and-web-tool-traffic-without-paid-ads.html)
