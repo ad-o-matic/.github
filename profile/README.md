@@ -1,6 +1,6 @@
 # Ad-o-matic & Page-o-matic
 
-Privacy-first cross-promotion tools for independent mobile apps and websites. No tracking IDs, cookies, or consent popups.
+Privacy-first cross-promotion tools for apps, web services, online stores, and businesses whose main revenue comes from services or sales rather than ad payouts. Not a direct competitor to AdMob or AdSense: turn spare banner space into visibility across other apps, websites, and marketplaces with no tracking IDs, cookies, or consent popups.
 
 ## Projects
 
